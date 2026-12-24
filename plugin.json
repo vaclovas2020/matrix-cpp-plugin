@@ -1,0 +1,9 @@
+{
+  "id": "cpp",
+  "name": "C/C++",
+  "version": "1.0.0",
+  "description": "Runs clangd for C and C++: errors and warnings, completion, hover, go to definition, signature help, formatting and the outline.",
+  "author": "vaclovas2020",
+  "main": "index.js",
+  "minMatrixVersion": "1.10.0"
+}
